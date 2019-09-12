@@ -12,3 +12,5 @@ The second half aims for a swiss-army knife like tool for DnD players. Usually t
 * Dice Roller
 * Notes Page
 * Game-Statistics Page
+
+**jdob**: :white_check_mark: 9/12/19
