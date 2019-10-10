@@ -3,5 +3,6 @@ This Week
 
 Next Week
 * Making it possible to add more than one model and delete them. The system im using needs to be changed to take this into account
+
 blockers
 * Need a licences for stereo view, it's weird and hard to set up. 
