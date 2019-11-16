@@ -1,0 +1,3 @@
+This week: AR portion has been completed. Also worked on die roller advantage and disadvantage features. Ironically, dnd side features we thought would be easy to implement have hardly been implemented up to this point(6+ features remain) because they require more logic and a greater grasp of Kotlin than we anticipated. 
+Next week: My greatest undertaking will be a random item generator.
+Blockers: n/a
